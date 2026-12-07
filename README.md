@@ -1,5 +1,4 @@
 <!-- mcp-name: io.github.CSOAI-ORG/content-calendar-ai-mcp -->
-[![MCP Scorecard: 74/100](https://img.shields.io/badge/proofof.ai-74%2F100-5b21b6)](https://proofof.ai/scorecard/content-calendar-ai-mcp.html)
 
 # Content Calendar Ai MCP
 
@@ -90,10 +89,8 @@ Build something that touches users? You need compliance. MEOK ships 38 governanc
 npx meok-setup --pack governance
 ```
 
-
 → Full catalogue: [councilof.ai](https://councilof.ai)
 → MEOK AI Labs: [meok.ai](https://meok.ai)
-
 
 ## See also
 
